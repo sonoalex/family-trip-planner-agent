@@ -1,0 +1,372 @@
+{
+  "destination": "London, UK",
+  "duration": 3,
+  "detailed_itinerary": [
+    {
+      "day": 1,
+      "date": "2025-09-20",
+      "theme": "Arrival and Introduction",
+      "special_considerations": "First day - arrival and settling in",
+      "schedule": [
+        {
+          "time": "10:00 AM",
+          "activity": "Arrival at London Luton Airport",
+          "location": "London Luton Airport",
+          "distance_from_hotel": "N/A",
+          "duration": "1 hour",
+          "cost": "Included in flight cost",
+          "age_range": "All ages",
+          "description": "Arrival and customs clearance at London Luton Airport",
+          "tips": [
+            "Keep passports and travel documents handy"
+          ],
+          "meal_suggestion": "N/A",
+          "transportation": "N/A",
+          "backup_option": "N/A"
+        },
+        {
+          "time": "11:30 AM",
+          "activity": "Transfer to London City Hotel",
+          "location": "London City Hotel",
+          "distance_from_hotel": "Approximately 1 hour by car",
+          "duration": "1 hour",
+          "cost": "£50-£70",
+          "age_range": "All ages",
+          "description": "Private car transfer to the hotel",
+          "tips": [
+            "Pre-book the transfer for convenience"
+          ],
+          "transportation": "Private car",
+          "backup_option": "Taxi service"
+        },
+        {
+          "time": "12:30 PM",
+          "activity": "Lunch",
+          "location": "Hotel Restaurant",
+          "distance_from_hotel": "0 minutes",
+          "duration": "1 hour",
+          "cost": "£20-£30",
+          "age_range": "All ages",
+          "description": "Lunch at hotel's restaurant",
+          "tips": [
+            "Try local specialities"
+          ],
+          "meal_suggestion": "Hotel restaurant",
+          "transportation": "Walking",
+          "backup_option": "Room Service"
+        },
+        {
+          "time": "15:00 PM",
+          "activity": "Check-in and Relax",
+          "location": "London City Hotel",
+          "distance_from_hotel": "0 minutes",
+          "duration": "Rest of the day",
+          "cost": "Included in hotel cost",
+          "age_range": "All ages",
+          "description": "Check-in, unpack and relax in the hotel",
+          "tips": [
+            "Explore hotel amenities like pool and kids club"
+          ],
+          "meal_suggestion": "Dinner at hotel restaurant",
+          "transportation": "N/A",
+          "backup_option": "N/A"
+        }
+      ],
+      "meals": [
+        {
+          "type": "dinner",
+          "time": "7:00 PM",
+          "restaurant": "Hotel restaurant",
+          "location": "Hotel",
+          "cuisine": "Local",
+          "family_friendly_features": [
+            "high chairs",
+            "kids menu"
+          ],
+          "distance_from_hotel": "0 minutes"
+        }
+      ],
+      "transportation_summary": "Private car from airport to hotel",
+      "total_cost_estimate": "£70-£100"
+    },
+    {
+      "day": 2,
+      "date": "2025-09-21",
+      "theme": "Cultural Exploration",
+      "special_considerations": "Full day of activities",
+      "schedule": [
+        {
+          "time": "8:00 AM",
+          "activity": "Breakfast at hotel",
+          "location": "Hotel restaurant",
+          "distance_from_hotel": "0 minutes",
+          "duration": "1 hour",
+          "cost": "Included in hotel cost",
+          "age_range": "All ages",
+          "description": "Start the day with a hearty breakfast",
+          "tips": [
+            "Fuel up for the day ahead"
+          ],
+          "meal_suggestion": "Hotel breakfast",
+          "transportation": "N/A",
+          "backup_option": "N/A"
+        },
+        {
+          "time": "9:30 AM",
+          "activity": "Visit to British Museum",
+          "location": "British Museum",
+          "distance_from_hotel": "20 minutes by bus",
+          "duration": "2 hours",
+          "cost": "Free",
+          "age_range": "All ages",
+          "description": "Explore the history and culture at the British Museum",
+          "tips": [
+            "Don't miss the Egyptian mummies"
+          ],
+          "meal_suggestion": "Cafe in the museum",
+          "transportation": "Bus",
+          "backup_option": "Taxi"
+        },
+        {
+          "time": "12:30 PM",
+          "activity": "Lunch at Wagamama",
+          "location": "Wagamama Bloomsbury",
+          "distance_from_hotel": "10 minutes walk from museum",
+          "duration": "1 hour",
+          "cost": "£40-£60",
+          "age_range": "All ages",
+          "description": "Lunch at kid-friendly restaurant Wagamama",
+          "tips": [
+            "Try the kids menu"
+          ],
+          "meal_suggestion": "Wagamama Bloomsbury",
+          "transportation": "Walking",
+          "backup_option": "Cafe in the museum"
+        },
+        {
+          "time": "14:00 PM",
+          "activity": "Visit to London Zoo",
+          "location": "London Zoo",
+          "distance_from_hotel": "30 minutes by bus",
+          "duration": "2-3 hours",
+          "cost": "£60-£80",
+          "age_range": "All ages",
+          "description": "Spend the afternoon at London Zoo",
+          "tips": [
+            "Don't miss the Penguin Beach"
+          ],
+          "meal_suggestion": "Cafe in the zoo",
+          "transportation": "Bus",
+          "backup_option": "Taxi"
+        },
+        {
+          "time": "18:00 PM",
+          "activity": "Return to hotel",
+          "location": "London City Hotel",
+          "distance_from_hotel": "30 minutes by bus",
+          "duration": "30 minutes",
+          "cost": "Included in bus fare",
+          "age_range": "All ages",
+          "description": "Return to hotel to freshen up before dinner",
+          "tips": [
+            "Take the bus for an easy ride back"
+          ],
+          "meal_suggestion": "Dinner at hotel restaurant",
+          "transportation": "Bus",
+          "backup_option": "Taxi"
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "time": "8:00 AM",
+          "restaurant": "Hotel restaurant",
+          "location": "Hotel",
+          "cuisine": "International",
+          "family_friendly_features": [
+            "high chairs",
+            "kids menu"
+          ],
+          "distance_from_hotel": "0 minutes"
+        },
+        {
+          "type": "lunch",
+          "time": "12:30 PM",
+          "restaurant": "Wagamama Bloomsbury",
+          "location": "Bloomsbury",
+          "cuisine": "Asian",
+          "family_friendly_features": [
+            "high chairs",
+            "kids menu"
+          ],
+          "distance_from_hotel": "30 minutes by bus"
+        },
+        {
+          "type": "dinner",
+          "time": "7:00 PM",
+          "restaurant": "Hotel restaurant",
+          "location": "Hotel",
+          "cuisine": "Local",
+          "family_friendly_features": [
+            "high chairs",
+            "kids menu"
+          ],
+          "distance_from_hotel": "0 minutes"
+        }
+      ],
+      "transportation_summary": "Mix of walking and public transport",
+      "total_cost_estimate": "£100-£140"
+    },
+    {
+      "day": 3,
+      "date": "2025-09-22",
+      "theme": "Final Day Adventures",
+      "special_considerations": "Last day - check-out considerations",
+      "schedule": [
+        {
+          "time": "8:00 AM",
+          "activity": "Early breakfast and check-out",
+          "location": "Hotel",
+          "distance_from_hotel": "0 minutes",
+          "duration": "1 hour",
+          "cost": "Included in hotel cost",
+          "age_range": "All ages",
+          "description": "Check-out and store luggage at hotel",
+          "tips": [
+            "Pack efficiently",
+            "Leave luggage at hotel"
+          ],
+          "meal_suggestion": "Hotel breakfast",
+          "transportation": "N/A",
+          "backup_option": "N/A"
+        },
+        {
+          "time": "9:30 AM",
+          "activity": "Visit to Natural History Museum",
+          "location": "Natural History Museum",
+          "distance_from_hotel": "30 minutes by bus",
+          "duration": "2 hours",
+          "cost": "Free",
+          "age_range": "All ages",
+          "description": "Explore the wonders of nature at the museum",
+          "tips": [
+            "Don't miss the dinosaur exhibit"
+          ],
+          "meal_suggestion": "Cafe in the museum",
+          "transportation": "Bus",
+          "backup_option": "Taxi"
+        },
+        {
+          "time": "12:30 PM",
+          "activity": "Lunch at Honest Burgers",
+          "location": "Honest Burgers South Kensington",
+          "distance_from_hotel": "10 minutes walk from museum",
+          "duration": "1 hour",
+          "cost": "£40-£60",
+          "age_range": "All ages",
+          "description": "Lunch at kid-friendly restaurant Honest Burgers",
+          "tips": [
+            "Try the kids menu"
+          ],
+          "meal_suggestion": "Honest Burgers South Kensington",
+          "transportation": "Walking",
+          "backup_option": "Cafe in the museum"
+        },
+        {
+          "time": "14:00 PM",
+          "activity": "Visit to Hyde Park",
+          "location": "Hyde Park",
+          "distance_from_hotel": "15 minutes walk from restaurant",
+          "duration": "2 hours",
+          "cost": "Free",
+          "age_range": "All ages",
+          "description": "Spend the afternoon at Hyde Park",
+          "tips": [
+            "Enjoy the playground and paddle boats"
+          ],
+          "meal_suggestion": "Snacks in park",
+          "transportation": "Walking",
+          "backup_option": "Taxi"
+        },
+        {
+          "time": "16:30 PM",
+          "activity": "Return to hotel and collect luggage",
+          "location": "London City Hotel",
+          "distance_from_hotel": "20 minutes by bus",
+          "duration": "30 minutes",
+          "cost": "Included in bus fare",
+          "age_range": "All ages",
+          "description": "Return to hotel to collect luggage",
+          "tips": [
+            "Ensure all belongings are collected"
+          ],
+          "meal_suggestion": "Snacks",
+          "transportation": "Bus",
+          "backup_option": "Taxi"
+        },
+        {
+          "time": "17:30 PM",
+          "activity": "Transfer to London Luton Airport",
+          "location": "London Luton Airport",
+          "distance_from_hotel": "Approximately 1 hour by car",
+          "duration": "1 hour",
+          "cost": "£50-£70",
+          "age_range": "All ages",
+          "description": "Private car transfer to the airport",
+          "tips": [
+            "Leave ample time for security checks"
+          ],
+          "transportation": "Private car",
+          "backup_option": "Taxi service"
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "time": "8:00 AM",
+          "restaurant": "Hotel restaurant",
+          "location": "Hotel",
+          "cuisine": "International",
+          "family_friendly_features": [
+            "high chairs",
+            "kids menu"
+          ],
+          "distance_from_hotel": "0 minutes"
+        },
+        {
+          "type": "lunch",
+          "time": "12:30 PM",
+          "restaurant": "Honest Burgers South Kensington",
+          "location": "South Kensington",
+          "cuisine": "Burgers",
+          "family_friendly_features": [
+            "high chairs",
+            "kids menu"
+          ],
+          "distance_from_hotel": "40 minutes by bus"
+        }
+      ],
+      "transportation_summary": "Final day activities near hotel",
+      "total_cost_estimate": "£90-£130"
+    }
+  ],
+  "practical_tips": [
+    "Pack a light stroller for walking around the city",
+    "Bring a child carrier for the younger child",
+    "Always carry water and snacks for the kids",
+    "Keep a raincoat or umbrella handy for unpredictable weather",
+    "Use the Oyster card for convenient travel in public transport"
+  ],
+  "emergency_info": {
+    "local_hospital": "Royal London Hospital",
+    "pharmacy": "Boots Pharmacy, Old Street",
+    "emergency_contacts": "Police, Fire, Ambulance: 999"
+  },
+  "total_cost_estimate": null,
+  "created_at": "2025-08-29T17:00:22.378171",
+  "export_info": {
+    "exported_at": "2025-08-29T17:00:22.378655",
+    "format": "json",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,60 @@
+# Family Trip Planner Configuration Example
+# Copy this file to 'trip_config.yaml' and edit with your real trip details
+
+# Family Information
+family:
+  adults: 2
+  children: [4, 7]  # Ages of children
+  budget_range: "moderate"  # Options: budget, moderate, luxury
+  interests:
+    - museums
+    - outdoor activities
+    - theme parks
+    - cultural sites
+    - food
+    - shopping
+  dietary_restrictions: []  # e.g., ["vegetarian", "gluten-free"]
+  mobility_needs: []  # e.g., ["wheelchair accessible"]
+  preferred_accommodation: "family-friendly hotel with pool"
+
+# Trip Information
+trip:
+  destination: "Paris, France"
+  duration_days: 4
+  travel_dates: "June 15-19, 2025"
+  trip_type: "cultural"  # Options: adventure, relaxation, cultural, educational, mixed
+  max_travel_time_per_day: 2  # Maximum hours of travel per day
+  nap_time_needed: true
+  child_friendly_only: true
+
+# Hotel Information
+hotel:
+  name: "Hotel Example Paris"
+  address: "123 Rue de la Paix, 75001 Paris, France"
+  check_in_time: "15:00"
+  check_out_time: "11:00"
+  amenities:
+    - pool
+    - kids club
+    - restaurant
+    - concierge
+    - family rooms
+    - wifi
+
+# Flight Information
+flights:
+  arrival_airport: "Paris Charles de Gaulle (CDG)"
+  arrival_time: "2025-06-15 14:30"  # Format: YYYY-MM-DD HH:MM
+  departure_airport: "Paris Charles de Gaulle (CDG)"
+  departure_time: "2025-06-19 16:45"  # Format: YYYY-MM-DD HH:MM
+  airline: "Air France"
+
+# Optional: Custom preferences
+preferences:
+  preferred_activities_per_day: 3
+  meal_times:
+    breakfast: "08:30"
+    lunch: "12:30"
+    dinner: "19:00"
+  rest_periods: true
+  weather_backup_plans: true
